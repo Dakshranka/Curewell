@@ -25,7 +25,7 @@ const Navbar = () => {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-              <NavLink to="/" className={linkClass}>
+              <NavLink to="/doctors" className={linkClass}>
                 View Doctors
               </NavLink>
             </li>

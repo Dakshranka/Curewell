@@ -9,14 +9,17 @@ import ViewTodaySurgery from "./components/ViewTodaySurgery";
 import UpdateSurgery from "./components/UpdateSurgery";
 import AddSurgery from "./components/AddSurgery";
 import UpdateDoctor from "./components/UpdateDoctor";
+import Home from "./components/Home";
+import Footer from "./components/Footer";
 
 const App = () => {
   return (
-    <div className="min-vh-100 bg-light">
+    <div className="min-vh-100 bg-light d-flex flex-column">
       <Navbar />
-      <div className="pb-4">
+      <main className="flex-grow-1 pb-4">
         <Routes>
-          <Route path="/" element={<ViewDoctors />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/doctors" element={<ViewDoctors />} />
           <Route path="/add-doctor" element={<AddDoctor />} />
           <Route path="/specializations" element={<ViewSpecializations />} />
           <Route
@@ -29,7 +32,8 @@ const App = () => {
           <Route path="/doctors/:id/edit" element={<UpdateDoctor />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </div>
+      </main>
+      <Footer />
     </div>
   );
 };
